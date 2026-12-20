@@ -1,0 +1,75 @@
+{
+  "$schema": "by-your-design/tokens/v0.1",
+  "meta": {
+    "project": "project-name",
+    "direction": "chosen-direction-name",
+    "themeDefault": "dark",
+    "platforms": ["web", "tauri", "qt"]
+  },
+  "color": {
+    "dark": {
+      "bg": {
+        "base": "#0B0C0E",
+        "surface": "#121417",
+        "elevated": "#1A1D22",
+        "hover": "#22262D"
+      },
+      "border": {
+        "subtle": "rgba(255, 255, 255, 0.08)",
+        "strong": "rgba(255, 255, 255, 0.16)",
+        "focus": "#4F8CFF"
+      },
+      "text": {
+        "primary": "#F2F4F8",
+        "secondary": "#9AA3B2",
+        "muted": "#667080",
+        "onAccent": "#FFFFFF"
+      },
+      "accent": {
+        "primary": "#4F8CFF",
+        "hover": "#699EFF",
+        "subtle": "rgba(79, 140, 255, 0.14)"
+      },
+      "semantic": {
+        "success": "#3ECF8E",
+        "warning": "#F5A524",
+        "danger": "#F05252"
+      }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "ui": "Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif",
+      "mono": "'JetBrains Mono', 'Cascadia Code', Consolas, monospace"
+    },
+    "scale": {
+      "xs": 11,
+      "sm": 12,
+      "base": 14,
+      "lg": 16,
+      "xl": 20,
+      "2xl": 26
+    },
+    "lineHeight": {
+      "tight": 1.25,
+      "normal": 1.5,
+      "relaxed": 1.65
+    }
+  },
+  "spacing": {
+    "unit": 4,
+    "scale": [0, 4, 8, 12, 16, 20, 24, 32, 40, 48]
+  },
+  "radius": {
+    "none": 0,
+    "sm": 4,
+    "md": 6,
+    "lg": 10,
+    "full": 9999
+  },
+  "motion": {
+    "fastMs": 120,
+    "normalMs": 180,
+    "easing": "cubic-bezier(0.2, 0, 0, 1)"
+  }
+}
